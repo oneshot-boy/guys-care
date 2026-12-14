@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GUYS | 모래소독 방역 · 방역소독 전문</title>
+<meta name="description" content="GUYS는 모래놀이터 전문 소독 방역 업체입니다. 전용 장비 모래 뒤집기·이물질 제거, 고온 스팀 살균, 놀이기구 스팀 방역, 친환경 약제 살포까지. 어린이집·유치원·학교·공원·아파트 단지·상가·병원 방역소독, 전국 시·도 방문 상담.">
+<meta name="keywords" content="모래소독, 모래놀이터 소독, 방역소독, 놀이터 방역, 어린이집 방역, 유치원 방역, 해충방제, 광주 방역, GUYS">
+<meta name="theme-color" content="#061020">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GUYS | 모래소독 방역 · 방역소독 전문">
+<meta property="og:description" content="아이들이 안전하게 뛰어놀 수 있는 공간. 모래 뒤집기부터 고온 스팀 살균·친환경 약제 살포까지, 모래놀이터 전문 GUYS가 직접 시공합니다.">
+<meta property="og:image" content="https://oneshot-boy.github.io/guys-care/assets/og-guys.jpg">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://oneshot-boy.github.io/guys-care/">
+<meta property="og:url" content="https://oneshot-boy.github.io/guys-care/">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "GUYS 방역소독 · 모래소독 전문",
+  "alternateName": "GUYS",
+  "description": "모래놀이터 전문 소독 방역 및 실내·외 공간 방역소독, 해충 방제",
+  "telephone": "+82-10-3638-2224",
+  "areaServed": "대한민국 전국",
+  "serviceType": ["모래놀이터 소독 방역", "방역소독", "해충 방제", "놀이기구 스팀 방역"],
+  "image": "assets/og-guys.jpg"
+}
+</script>
+<style>
+  :root{
+    --navy-950:#040b16;
+    --navy-900:#061020;
+    --navy-800:#0a1828;
+    --navy-700:#0f2237;
+    --line:rgba(255,255,255,.10);
+    --line-soft:rgba(255,255,255,.06);
+    --white:#f4f7fb;
+    --muted:#a9b8cb;
+    --muted-2:#7f93ab;
+    --green:#5fd23f;
+    --green-2:#2fb46b;
+    --green-soft:rgba(95,210,63,.12);
+    --radius:18px;
+    --max:1160px;
+    --shadow:0 24px 60px -24px rgba(0,0,0,.75);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--navy-900);
+    color:var(--white);
+    font-family:"Pretendard","Pretendard Variable","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;
+    line-height:1.7;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,p{margin:0}
+  .wrap{width:min(100% - 40px,var(--max));margin-inline:auto}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--green);
+  }
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--green);border-radius:2px}
+  h2.sec-title{
+    font-size:clamp(24px,3.4vw,36px);
+    line-height:1.32;letter-spacing:-.03em;font-weight:800;margin-top:14px;
+  }
+  .sec-lead{color:var(--muted);margin-top:14px;max-width:62ch;font-size:clamp(15px,1.6vw,17px)}
+  section{position:relative}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:fixed;inset:0 0 auto 0;z-index:60;
+    padding:14px 0;
+    background:linear-gradient(to bottom,rgba(4,11,22,.92),rgba(4,11,22,.55) 70%,transparent);
+    transition:background .3s ease,box-shadow .3s ease,padding .3s ease,backdrop-filter .3s;
+  }
+  .site-header.solid{
+    background:rgba(4,11,22,.92);
+    backdrop-filter:blur(12px);
+    box-shadow:0 1px 0 var(--line-soft),0 10px 30px -18px rgba(0,0,0,.9);
+    padding:10px 0;
+  }
+  .header-inner{display:flex;align-items:center;gap:18px}
+  .brand{display:flex;align-items:center;gap:11px;min-width:0}
+  .brand img{width:38px;height:38px;flex:0 0 auto}
+  .brand-txt{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+  .brand-word{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:20px;letter-spacing:.22em;font-weight:700;
+  }
+  .brand-sub{font-size:10.5px;color:var(--muted-2);letter-spacing:.02em;white-space:nowrap}
+  .nav{display:flex;gap:26px;margin-left:auto;font-size:14.5px;color:#cfdaea;font-weight:600}
+  .nav a{position:relative;padding:4px 0;transition:color .2s}
+  .nav a::after{
+    content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--green);
+    transition:width .25s ease;border-radius:2px;
+  }
+  .nav a:hover{color:#fff}
+  .nav a:hover::after{width:100%}
+  .header-call{
+    display:inline-flex;align-items:center;gap:8px;margin-left:8px;
+    background:var(--green);color:#04180a;font-weight:800;font-size:14.5px;
+    padding:10px 16px;border-radius:999px;white-space:nowrap;
+    box-shadow:0 10px 24px -12px rgba(95,210,63,.85);
+    transition:transform .2s ease,filter .2s;
+  }
+  .header-call:hover{transform:translateY(-1px);filter:brightness(1.05)}
+  .header-call svg{width:16px;height:16px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;isolation:isolate;overflow:hidden;
+    padding:132px 0 76px;
+    background:
+      radial-gradient(900px 520px at 82% 8%,rgba(47,180,107,.22),transparent 62%),
+      radial-gradient(760px 520px at 8% 92%,rgba(24,96,168,.18),transparent 60%),
+      linear-gradient(180deg,#061020 0%,#081827 58%,#0a1a2c 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background-image:
+      linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(circle at 60% 30%,#000 15%,transparent 72%);
+    -webkit-mask-image:radial-gradient(circle at 60% 30%,#000 15%,transparent 72%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:center}
+  .hero h1{
+    font-size:clamp(30px,4.5vw,52px);
+    line-height:1.24;letter-spacing:-.035em;font-weight:800;margin-top:20px;
+    word-break:keep-all;
+  }
+  .hero h1 .hl{
+    background:linear-gradient(100deg,#8ce86a,#37bd6d 70%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero .lead{
+    color:#bccbd9;margin-top:20px;font-size:clamp(15px,1.7vw,17.5px);max-width:36em;
+    word-break:keep-all;
+  }
+  .hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+  .tag{
+    font-size:13px;color:#cfe0ee;background:rgba(255,255,255,.055);
+    border:1px solid var(--line);padding:7px 13px;border-radius:999px;font-weight:600;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    font-weight:800;font-size:16px;padding:15px 26px;border-radius:14px;
+    transition:transform .2s,box-shadow .2s,background .2s,border-color .2s;
+  }
+  .btn svg{width:18px;height:18px}
+  .btn-primary{
+    background:linear-gradient(120deg,#7ae257,#35b96c);
+    color:#03170a;box-shadow:0 18px 38px -18px rgba(95,210,63,.9);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 22px 44px -18px rgba(95,210,63,1)}
+  .btn-ghost{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);color:#fff;
+  }
+  .btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+  .hero-note{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;color:var(--muted-2)}
+
+  /* hero photo */
+  .hero-visual{position:relative}
+  .hero-photo{
+    position:relative;border-radius:26px;overflow:hidden;
+    box-shadow:var(--shadow),0 0 0 1px rgba(255,255,255,.10);
+    aspect-ratio:4/3.3;
+    background:#0d1b2b;
+  }
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+  .hero-photo::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(4,11,22,0) 46%,rgba(4,11,22,.82) 100%);
+  }
+  .hero-photo-cap{
+    position:absolute;left:16px;right:16px;bottom:16px;z-index:2;
+    display:flex;align-items:center;gap:12px;
+    padding:9px 18px 9px 9px;border-radius:999px;
+    background:rgba(6,17,30,.78);border:1px solid rgba(255,255,255,.18);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    box-shadow:0 10px 26px rgba(0,0,0,.30);
+  }
+  .hero-photo-cap img{
+    width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 18%;
+    flex:0 0 auto;box-shadow:0 0 0 2px var(--green);
+  }
+  .hero-photo-cap .cap-txt{display:flex;flex-direction:column;gap:2px;line-height:1.25}
+  .hero-photo-cap .cap-txt b{font-size:13.5px;color:#fff;font-weight:700;letter-spacing:-.2px}
+  .hero-photo-cap .cap-txt span{font-size:11.5px;color:#aec6dc;font-weight:500}
+  .float-card{
+    position:absolute;right:-16px;top:22px;z-index:3;
+    background:rgba(9,22,36,.92);backdrop-filter:blur(8px);
+    border:1px solid rgba(255,255,255,.14);border-radius:16px;
+    padding:13px 16px;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:12px;
+  }
+  .float-card .ic{
+    width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+    background:var(--green-soft);border:1px solid rgba(95,210,63,.28);
+  }
+  .float-card .ic svg{width:19px;height:19px;stroke:var(--green)}
+  .float-card b{display:block;font-size:14px;letter-spacing:-.02em}
+  .float-card span{display:block;font-size:11.5px;color:var(--muted-2)}
+
+  /* ---------- trust strip ---------- */
+  .trust{
+    background:var(--navy-800);
+    border-top:1px solid var(--line-soft);
+    border-bottom:1px solid var(--line-soft);
+    padding:34px 0;
+  }
+  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .trust-item{padding:6px 4px 6px 0;display:flex;gap:13px;align-items:flex-start}
+  .trust-item .ic{
+    flex:0 0 auto;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(160deg,rgba(95,210,63,.16),rgba(47,180,107,.05));
+    border:1px solid rgba(95,210,63,.22);
+  }
+  .trust-item .ic svg{width:21px;height:21px;stroke:var(--green)}
+  .trust-item b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+  .trust-item p{font-size:13px;color:var(--muted-2);margin-top:3px;line-height:1.55;word-break:keep-all}
+
+  /* ---------- generic section ---------- */
+  .sec{padding:88px 0}
+  .sec.alt{background:linear-gradient(180deg,#061020,#08182a 55%,#071527)}
+  .sec-head{max-width:720px}
+
+  /* ---------- sand feature ---------- */
+  .sand-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:48px;align-items:center;margin-top:44px}
+  .sand-card{
+    position:relative;border-radius:24px;padding:30px 26px 26px;
+    background:
+      radial-gradient(420px 240px at 80% 0%,rgba(95,210,63,.16),transparent 70%),
+      linear-gradient(160deg,#0d2135,#0a1727);
+    border:1px solid var(--line);
+    box-shadow:var(--shadow);
+    text-align:center;
+  }
+  .sand-card img{
+    width:176px;margin:0 auto 16px;background:#fff;border-radius:20px;padding:9px;
+    box-shadow:0 14px 30px -16px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.14);
+  }
+  .sand-card .badge{
+    display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;
+    color:var(--green);border:1px solid rgba(95,210,63,.35);background:rgba(95,210,63,.08);
+    padding:6px 12px;border-radius:999px;
+  }
+  .sand-card h3{font-size:20px;font-weight:800;margin-top:14px;letter-spacing:-.02em}
+  .sand-card p{font-size:13.5px;color:var(--muted-2);margin-top:8px}
+  .flow{display:grid;gap:12px;counter-reset:flow}
+  .flow li{
+    list-style:none;display:flex;gap:16px;align-items:flex-start;
+    background:rgba(255,255,255,.038);border:1px solid var(--line-soft);
+    border-radius:14px;padding:15px 18px;
+    transition:border-color .25s,background .25s,transform .25s;
+  }
+  .flow li:hover{border-color:rgba(95,210,63,.38);background:rgba(95,210,63,.06);transform:translateX(3px)}
+  .flow b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+  .flow p{font-size:13.5px;color:var(--muted);margin-top:2px;word-break:keep-all}
+  .num{
+    flex:0 0 auto;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    font-size:13px;font-weight:800;color:var(--green);
+    background:rgba(95,210,63,.1);border:1px solid rgba(95,210,63,.28);
+  }
+
+  /* ---------- process ---------- */
+  .proc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:44px}
+  .proc-card{
+    background:linear-gradient(170deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+    border:1px solid var(--line-soft);border-radius:20px;overflow:hidden;
+    transition:transform .3s ease,border-color .3s,box-shadow .3s;
+  }
+  .proc-card:hover{transform:translateY(-4px);border-color:rgba(95,210,63,.32);box-shadow:var(--shadow)}
+  .proc-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0b1a2a}
+  .proc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .proc-card:hover .proc-img img{transform:scale(1.045)}
+  .proc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,11,22,.35),rgba(4,11,22,0) 45%)}
+  .proc-no{
+    position:absolute;left:16px;top:16px;z-index:2;
+    width:36px;height:36px;border-radius:11px;display:grid;place-items:center;
+    font-weight:900;font-size:15px;color:#04180a;
+    background:linear-gradient(120deg,#8ce86a,#3cc076);
+    box-shadow:0 8px 20px -8px rgba(95,210,63,.9);
+  }
+  .proc-body{padding:20px 22px 24px}
+  .proc-body h3{font-size:18px;font-weight:800;letter-spacing:-.02em}
+  .proc-body p{font-size:14px;color:var(--muted);margin-top:8px;word-break:keep-all}
+  .proc-tag{display:inline-block;margin-top:14px;font-size:11.5px;font-weight:700;color:var(--green-2);letter-spacing:.06em}
+
+  /* ---------- disinfection ---------- */
+  .dis-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;margin-top:8px}
+  .dis-list{display:grid;gap:14px;margin-top:26px}
+  .dis-list li{list-style:none;display:flex;gap:14px}
+  .check{
+    flex:0 0 auto;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;margin-top:2px;
+    background:rgba(95,210,63,.14);border:1px solid rgba(95,210,63,.3);
+  }
+  .check svg{width:14px;height:14px;stroke:var(--green);stroke-width:3}
+  .dis-list b{font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+  .dis-list p{font-size:13.8px;color:var(--muted);margin-top:2px;word-break:keep-all}
+  .dis-photo{border-radius:22px;overflow:hidden;box-shadow:var(--shadow),0 0 0 1px rgba(255,255,255,.09)}
+  .dis-photo img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+
+  /* ---------- why ---------- */
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+  .why-card{
+    background:rgba(255,255,255,.04);border:1px solid var(--line-soft);
+    border-radius:18px;padding:24px 22px;
+    transition:border-color .3s,transform .3s,background .3s;
+  }
+  .why-card:hover{transform:translateY(-3px);border-color:rgba(95,210,63,.3);background:rgba(95,210,63,.05)}
+  .why-card .mk{
+    width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;
+    background:linear-gradient(160deg,rgba(95,210,63,.18),rgba(47,180,107,.04));
+    border:1px solid rgba(95,210,63,.22);
+  }
+  .why-card .mk svg{width:20px;height:20px;stroke:var(--green)}
+  .why-card h3{font-size:16.5px;font-weight:800;letter-spacing:-.02em}
+  .why-card p{font-size:13.8px;color:var(--muted);margin-top:7px;word-break:keep-all}
+
+  /* ---------- facilities ---------- */
+  .fac-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}
+  .fac{
+    display:flex;align-items:center;gap:12px;
+    background:rgba(255,255,255,.038);border:1px solid var(--line-soft);
+    border-radius:14px;padding:15px 16px;font-weight:700;font-size:15px;
+    transition:border-color .25s,background .25s;
+  }
+  .fac:hover{border-color:rgba(95,210,63,.32);background:rgba(95,210,63,.06)}
+  .fac .dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex:0 0 auto}
+  .fac small{display:block;font-size:11.5px;color:var(--muted-2);font-weight:500;letter-spacing:0}
+
+  /* ---------- gallery ---------- */
+  .gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}
+  .gal{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:1/1;background:#0b1a2a}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s}
+  .gal:hover img{transform:scale(1.06)}
+  .gal span{
+    position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;
+    font-size:12.5px;font-weight:700;color:#eef4fb;
+    background:linear-gradient(180deg,transparent,rgba(4,11,22,.88));
+  }
+
+  /* ---------- faq ---------- */
+  .faq-wrap{margin-top:40px;display:grid;gap:12px;max-width:900px}
+  details.qa{
+    background:rgba(255,255,255,.038);border:1px solid var(--line-soft);
+    border-radius:14px;padding:0 20px;overflow:hidden;
+    transition:border-color .25s,background .25s;
+  }
+  details.qa[open]{border-color:rgba(95,210,63,.34);background:rgba(95,210,63,.055)}
+  details.qa summary{
+    list-style:none;cursor:pointer;padding:18px 40px 18px 0;position:relative;
+    font-weight:800;font-size:15.5px;letter-spacing:-.02em;
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"Q";position:absolute;left:-2px;top:18px;color:var(--green);font-weight:900;
+    opacity:0;transition:opacity .2s;
+  }
+  details.qa summary{display:block;padding-left:28px}
+  details.qa summary::before{opacity:1}
+  details.qa summary::after{
+    content:"";position:absolute;right:6px;top:50%;width:10px;height:10px;
+    border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+    transform:translateY(-70%) rotate(45deg);transition:transform .28s ease,border-color .28s;
+  }
+  details.qa[open] summary::after{transform:translateY(-20%) rotate(-135deg);border-color:var(--green)}
+  details.qa .a{padding:0 8px 20px 28px;color:var(--muted);font-size:14.5px;word-break:keep-all}
+  details.qa .a p+p{margin-top:8px}
+
+  /* ---------- contact ---------- */
+  .contact{
+    position:relative;overflow:hidden;isolation:isolate;
+    padding:84px 0;
+    background:
+      radial-gradient(760px 420px at 50% 0%,rgba(95,210,63,.20),transparent 65%),
+      linear-gradient(180deg,#08182a,#040e1b);
+    border-top:1px solid var(--line-soft);
+    text-align:center;
+  }
+  .contact h2{font-size:clamp(26px,3.8vw,40px);line-height:1.3;letter-spacing:-.035em;font-weight:800;margin-top:16px}
+  .contact .lead{color:var(--muted);margin-top:14px;font-size:16px;max-width:44em;margin-inline:auto;word-break:keep-all}
+  .contact-phone{
+    display:inline-flex;align-items:center;gap:12px;margin-top:28px;
+    font-size:clamp(30px,5.4vw,50px);font-weight:900;letter-spacing:-.02em;
+    background:linear-gradient(100deg,#9bef79,#3cc076);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    transition:filter .2s;
+  }
+  .contact-phone:hover{filter:brightness(1.1)}
+  .contact-btns{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .contact-meta{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-size:13.5px;color:var(--muted-2)}
+  .contact-meta span{display:inline-flex;align-items:center;gap:7px}
+  .contact-meta i{width:6px;height:6px;border-radius:50%;background:var(--green-2);display:inline-block}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--navy-950);border-top:1px solid var(--line-soft);padding:40px 0 108px}
+  .foot-grid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+  .foot-brand{display:flex;align-items:center;gap:11px}
+  .foot-brand img{width:34px;height:34px}
+  .foot-brand b{font-family:Georgia,"Times New Roman",serif;letter-spacing:.2em;font-size:17px}
+  .foot-info{font-size:12.5px;color:var(--muted-2);line-height:1.9}
+  .foot-info strong{color:#c9d7e6;font-weight:700;display:inline-block;min-width:36px}
+  .copy{margin-top:18px;font-size:12px;color:#5f7186;border-top:1px solid var(--line-soft);padding-top:16px}
+
+  /* ---------- mobile bar ---------- */
+  .mobile-bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;
+    gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(4,11,22,.94);backdrop-filter:blur(12px);
+    border-top:1px solid rgba(255,255,255,.12);
+    box-shadow:0 -12px 30px -20px rgba(0,0,0,.9);
+  }
+  .mobile-bar a{
+    flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 10px;border-radius:13px;font-weight:800;font-size:15.5px;
+  }
+  .mobile-bar .call{background:linear-gradient(120deg,#7ae257,#35b96c);color:#03170a}
+  .mobile-bar .sms{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.24);color:#fff}
+  .mobile-bar svg{width:17px;height:17px}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.7,.25,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1180px){
+    .trust-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:980px){
+    .hero-grid,.sand-grid,.dis-grid{grid-template-columns:1fr;gap:34px}
+    .hero{padding-top:118px}
+    .hero-visual{max-width:560px}
+    .trust-grid{grid-template-columns:repeat(2,1fr);gap:18px 12px}
+    .why-grid{grid-template-columns:repeat(2,1fr)}
+    .fac-grid,.gal-grid{grid-template-columns:repeat(2,1fr)}
+    .nav{display:none}
+    .header-call{margin-left:auto}
+    .dis-photo{max-width:560px}
+  }
+  @media (max-width:720px){
+    .wrap{width:min(100% - 32px,var(--max))}
+    .sec{padding:64px 0}
+    .hero{padding:104px 0 56px}
+    .hero-actions .btn{flex:1 1 46%}
+    .proc-grid{grid-template-columns:1fr}
+    .trust-grid{grid-template-columns:1fr;gap:16px}
+    .why-grid{grid-template-columns:1fr}
+    .float-card{right:8px;top:12px;padding:10px 13px}
+    .float-card b{font-size:13px}
+    .mobile-bar{display:flex}
+    footer{padding-bottom:104px}
+    .brand-sub{display:none}
+    .hero-photo{aspect-ratio:4/3.6}
+    .hero-photo-cap{left:12px;right:12px;bottom:12px;gap:9px;padding:7px 13px 7px 7px}
+    .hero-photo-cap img{width:38px;height:38px}
+    .hero-photo-cap .cap-txt b{font-size:12.5px}
+    .hero-photo-cap .cap-txt span{font-size:11px}
+    .contact-btns .btn{flex:1 1 100%}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    *{transition-duration:.01ms !important;animation-duration:.01ms !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="GUYS 홈">
+      <img src="assets/logo-mark.png" alt="GUYS 로고">
+      <span class="brand-txt">
+        <span class="brand-word">GUYS</span>
+        <span class="brand-sub">방역소독 · 모래소독 전문</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#sand">모래놀이터 소독</a>
+      <a href="#process">시공 과정</a>
+      <a href="#disinfection">방역 · 해충</a>
+      <a href="#facility">대상 시설</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="header-call" href="tel:010-3638-2224">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      010-3638-2224
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">GUYS · SAND STERILIZING SERVICE</span>
+        <h1>아이들이 안전하게<br>뛰어놀 수 있는 공간<br><span class="hl">모래소독 방역</span></h1>
+        <p class="lead">전용 장비로 모래를 깊이 뒤집어 이물질을 걸러내고, 고온 스팀 살균과 친환경 약제 살포까지. 모래놀이터를 전문으로 하는 GUYS가 직접 시공합니다.</p>
+        <div class="hero-tags">
+          <span class="tag">어린이집 · 유치원 · 학교</span>
+          <span class="tag">공원 · 아파트 단지</span>
+          <span class="tag">상가 · 병원 · 각종 시설</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:010-3638-2224">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            전화 상담
+          </a>
+          <a class="btn btn-ghost" href="sms:010-3638-2224">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-4-.9L3 21l1.9-4.6A8.3 8.3 0 0 1 3.8 12 8.4 8.4 0 0 1 12 3.6h.5a8.4 8.4 0 0 1 8.5 7.9z"/></svg>
+            문자 상담
+          </a>
+        </div>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#5fd23f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          전국 시·도 방문 가능 · 무료 상담 후 현장 진단
+        </p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-photo">
+          <img src="assets/hero-owner.jpg" srcset="assets/hero-owner-720.jpg 720w, assets/hero-owner.jpg 1200w" sizes="(max-width:980px) 92vw, 520px" alt="GUYS 작업자가 놀이터 모래를 소독하는 현장" fetchpriority="high">
+          <div class="hero-photo-cap">
+            <img src="assets/ceo-profile.jpg" alt="GUYS 대표 유기상" width="46" height="46">
+            <span class="cap-txt"><b>대표 유기상 직접 방문</b><span>무료 현장 진단 · 맞춤 견적</span></span>
+          </div>
+        </div>
+        <div class="float-card">
+          <span class="ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/><path d="m8.5 11.5 2.5 2.5 4.5-5"/></svg>
+          </span>
+          <span>
+            <b>친환경 약제 사용</b>
+            <span>인체 무해 · 안심 시공</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="trust">
+    <div class="wrap">
+      <div class="trust-grid">
+        <div class="trust-item reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/><path d="m8.5 11.5 2.5 2.5 4.5-5"/></svg></span>
+          <div><b>위생 &amp; 안전</b><p>세균·바이러스·해충·유해물질까지 제거합니다</p></div>
+        </div>
+        <div class="trust-item reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.7 4-7"/></svg></span>
+          <div><b>친환경 약제</b><p>인체에 무해한 약제로 안심하고 시공합니다</p></div>
+        </div>
+        <div class="trust-item reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span>
+          <div><b>맞춤형 방역</b><p>시설 규모와 오염 상태에 맞춰 설계합니다</p></div>
+        </div>
+        <div class="trust-item reveal">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 15 2 2 4-4"/></svg></span>
+          <div><b>정기 관리 가능</b><p>무료 상담·현장 진단·맞춤 견적·신속한 시공</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAND -->
+  <section class="sec" id="sand">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Sand Playground Care</span>
+        <h2 class="sec-title">모래놀이터 전문 소독 방역</h2>
+        <p class="sec-lead">모래는 아이들의 손과 입에 가장 가까운 놀이 공간입니다. GUYS는 모래놀이터만을 위해 준비한 전용 장비와 공정 순서로, 겉만 쓸어내는 소독이 아니라 모래 속까지 관리합니다.</p>
+      </div>
+
+      <div class="sand-grid">
+        <div class="sand-card reveal">
+          <img src="assets/icon-sand.jpg" alt="모래소독 방역 아이콘" loading="lazy">
+          <span class="badge">SAND STERILIZING</span>
+          <h3>네 단계로 완성하는 모래 소독</h3>
+          <p>놀이터 한 곳을 네 단계로 나누어, 아이가 만지는 모래와 놀이기구를 함께 관리합니다.</p>
+        </div>
+
+        <ul class="flow reveal">
+          <li>
+            <span class="num">01</span>
+            <div><b>전용 장비 모래 뒤집기 · 이물질 제거</b><p>굳어 있는 모래를 전용 장비로 깊이 뒤집어, 묻혀 있던 이물질과 오염물을 끌어올려 제거합니다.</p></div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div><b>고온 스팀 살균</b><p>고온 스팀으로 모래 속 세균과 바이러스를 살균합니다. 약제만으로는 닿기 어려운 깊은 층까지 관리합니다.</p></div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div><b>놀이기구 스팀 방역</b><p>미끄럼틀·그네·놀이터 구조물처럼 아이 손이 닿는 표면을 스팀으로 방역합니다.</p></div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div><b>친환경 약제 살포 및 평탄화</b><p>인체에 무해한 친환경 약제를 살포하고 모래를 고르게 펴서, 아이들이 안심하고 놀 수 있는 상태로 마무리합니다.</p></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec alt" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Process</span>
+        <h2 class="sec-title">실제 시공 4단계</h2>
+        <p class="sec-lead">현장 사진 그대로, GUYS의 작업 순서입니다. 눈에 보이는 모래 상태와 시설 규모를 먼저 확인한 뒤 필요한 공정을 진행합니다.</p>
+      </div>
+
+      <div class="proc-grid">
+        <article class="proc-card reveal">
+          <div class="proc-img">
+            <span class="proc-no">1</span>
+            <img src="assets/step1-flip.jpg" alt="전용 장비로 모래를 뒤집고 이물질을 제거하는 모습" loading="lazy">
+          </div>
+          <div class="proc-body">
+            <h3>전용 장비 모래 뒤집기</h3>
+            <p>굳어 있는 모래를 전용 장비로 깊이 뒤집어, 묻혀 있던 이물질과 오염물을 끌어올려 제거합니다.</p>
+            <span class="proc-tag">STEP 01 · 이물질 제거</span>
+          </div>
+        </article>
+
+        <article class="proc-card reveal">
+          <div class="proc-img">
+            <span class="proc-no">2</span>
+            <img src="assets/step2-steam.jpg" alt="모래 위에 고온 스팀을 뿌려 살균하는 모습" loading="lazy">
+          </div>
+          <div class="proc-body">
+            <h3>고온 스팀 살균</h3>
+            <p>고온 스팀으로 모래 속 세균과 바이러스를 살균합니다. 표면이 아닌 모래 속까지 관리합니다.</p>
+            <span class="proc-tag">STEP 02 · 살균</span>
+          </div>
+        </article>
+
+        <article class="proc-card reveal">
+          <div class="proc-img">
+            <span class="proc-no">3</span>
+            <img src="assets/step3-play.jpg" alt="놀이기구에 고온 스팀 방역을 하는 모습" loading="lazy">
+          </div>
+          <div class="proc-body">
+            <h3>놀이기구 스팀 방역</h3>
+            <p>미끄럼틀·그네 등 아이 손이 닿는 놀이기구 표면을 스팀으로 방역합니다.</p>
+            <span class="proc-tag">STEP 03 · 놀이기구</span>
+          </div>
+        </article>
+
+        <article class="proc-card reveal">
+          <div class="proc-img">
+            <span class="proc-no">4</span>
+            <img src="assets/step4-spray.jpg" alt="친환경 약제를 살포하는 모습" loading="lazy">
+          </div>
+          <div class="proc-body">
+            <h3>친환경 약제 살포 및 평탄화</h3>
+            <p>인체에 무해한 친환경 약제를 살포하고 모래를 평탄하게 정리해 마무리합니다. 약제가 마른 뒤 이용하실 수 있도록 현장에서 안내드립니다.</p>
+            <span class="proc-tag">STEP 04 · 살포 · 정리</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISINFECTION -->
+  <section class="sec" id="disinfection">
+    <div class="wrap dis-grid">
+      <div class="reveal">
+        <span class="eyebrow">Disinfection &amp; Pest Control</span>
+        <h2 class="sec-title">실내·외 공간 방역소독<br>&amp; 해충 방제</h2>
+        <p class="sec-lead">모래놀이터뿐 아니라 아이들이 머무는 실내 공간과 시설 전체를 함께 관리합니다. 정기 관리와 1회성 집중 방역, 두 가지 방식 모두 진행할 수 있습니다.</p>
+        <ul class="dis-list">
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><b>정기 관리</b><p>시설 이용 형태와 환경에 맞춰 주기를 정하고, 정해진 주기마다 방문해 관리합니다.</p></div>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><b>1회성 집중 방역</b><p>개원·이사·행사·휴원 기간 등 필요한 시점에 한 번에 집중 방역을 진행합니다.</p></div>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><b>해충 방제</b><p>모기·파리·바퀴벌레 등 실내외 해충을 발생 원인과 함께 관리합니다.</p></div>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <div><b>교실 · 급식실 · 화장실 · 공용부</b><p>아이 손이 닿는 곳, 냄새와 습기가 머무는 곳을 중심으로 시공합니다.</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="dis-photo reveal">
+        <img src="assets/site-1.jpg" alt="모래놀이터에서 장비를 준비하는 GUYS 작업 현장" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="sec alt" id="why">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Why Regular Care</span>
+        <h2 class="sec-title">모래놀이터, 왜 정기 소독이 필요할까요?</h2>
+        <p class="sec-lead">겉으로는 깨끗해 보여도 모래 속은 다릅니다. 아이들이 매일 만지고, 넘어지고, 뛰어노는 공간이기 때문에 관리 방식이 중요합니다.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card reveal">
+          <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>
+          <h3>아이들의 손과 입에 가장 가까운 곳</h3>
+          <p>놀이 중 모래가 손에 묻고, 그 손이 다시 입으로 향합니다. 눈에 보이지 않는 오염이 그대로 옮겨갈 수 있습니다.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></span>
+          <h3>배설물 · 음식물 · 낙엽이 쌓입니다</h3>
+          <p>고양이·새 배설물, 간식 부스러기, 낙엽이 모래와 섞이면 냄새와 세균의 원인이 됩니다.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2s6 6.5 6 11a6 6 0 0 1-12 0C6 8.5 12 2 12 2z"/></svg></span>
+          <h3>비 온 뒤 눅눅한 모래</h3>
+          <p>물기가 오래 남으면 곰팡이와 냄새가 생기기 쉽습니다. 뒤집어 말려 주는 과정이 필요합니다.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18M7 4v4M14 12v4"/></svg></span>
+          <h3>바람에 날리는 미세 먼지</h3>
+          <p>마른 모래는 먼지로 날려 아이들의 호흡기로 들어갑니다. 약제 살포와 평탄화가 이를 줄여 줍니다.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 10l7-7 7 7"/></svg></span>
+          <h3>표면만 쓸어서는 부족합니다</h3>
+          <p>오염은 모래 아래로 스며듭니다. 전용 장비로 뒤집고 스팀을 넣어야 깊은 층까지 관리됩니다.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/></svg></span>
+          <h3>학부모가 확인하는 부분입니다</h3>
+          <p>놀이터 관리 상태는 시설을 이용하는 학부모가 가장 먼저 알아차립니다. 정기 관리 이력이 신뢰가 됩니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITY -->
+  <section class="sec" id="facility">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Facilities</span>
+        <h2 class="sec-title">이런 곳을 관리합니다</h2>
+        <p class="sec-lead">전국 시·도 방문이 가능합니다. 시설 규모와 형태에 맞춰 공정과 견적을 안내드립니다.</p>
+      </div>
+      <div class="fac-grid">
+        <div class="fac reveal"><span class="dot"></span><div>어린이집<small>실내외 놀이터 · 교실</small></div></div>
+        <div class="fac reveal"><span class="dot"></span><div>유치원<small>모래놀이터 · 놀이기구</small></div></div>
+        <div class="fac reveal"><span class="dot"></span><div>학교<small>운동장 · 놀이시설</small></div></div>
+        <div class="fac reveal"><span class="dot"></span><div>공원<small>어린이 공원 · 근린공원</small></div></div>
+        <div class="fac reveal"><span class="dot"></span><div>아파트 단지<small>단지 내 놀이터 · 공용부</small></div></div>
+        <div class="fac reveal"><span class="dot"></span><div>상가<small>매장 · 공용 공간</small></div></div>
+        <div class="fac reveal"><span class="dot"></span><div>병원<small>진료실 · 대기 공간</small></div></div>
+        <div class="fac reveal"><span class="dot"></span><div>각종 시설<small>체육 · 복지 · 교육 시설</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="sec alt" id="gallery">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Field Photos</span>
+        <h2 class="sec-title">현장 사진</h2>
+        <p class="sec-lead">실제로 방문해 작업한 현장입니다. 모래 상태와 시설 구조에 따라 장비와 순서를 조정합니다.</p>
+      </div>
+      <div class="gal-grid">
+        <figure class="gal reveal"><img src="assets/site-1.jpg" alt="모래놀이터 작업 전 장비를 세팅한 현장" loading="lazy"><span>작업 장비 세팅</span></figure>
+        <figure class="gal reveal"><img src="assets/site-2.jpg" alt="놀이터 모래에 스팀 소독을 하는 현장" loading="lazy"><span>모래 스팀 소독</span></figure>
+        <figure class="gal reveal"><img src="assets/site-3.jpg" alt="어린이놀이터 모래를 고온 스팀으로 살균하는 현장" loading="lazy"><span>놀이터 모래 살균</span></figure>
+        <figure class="gal reveal"><img src="assets/site-4.jpg" alt="놀이기구에 스팀 방역을 하는 현장" loading="lazy"><span>놀이기구 방역</span></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 class="sec-title">자주 묻는 질문</h2>
+      </div>
+      <div class="faq-wrap">
+        <details class="qa reveal" open>
+          <summary>모래소독은 얼마나 걸리나요?</summary>
+          <div class="a"><p>놀이터 면적과 모래 상태, 놀이기구 수에 따라 다릅니다. 현장을 확인한 뒤 예상 소요 시간을 미리 안내드리며, 시설 이용에 지장이 없도록 일정을 함께 조율합니다.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>소독 후 아이들이 바로 놀 수 있나요?</summary>
+          <div class="a"><p>친환경 약제를 사용하지만, 살포 후 약제가 마르는 시간이 필요합니다. 작업 마무리 시점에 이용 가능한 시간을 현장에서 안내드립니다.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>비용은 어떻게 정해지나요?</summary>
+          <div class="a"><p>면적, 모래 오염 상태, 놀이기구 수, 방문 지역에 따라 견적이 달라집니다. 무료 상담과 현장 진단 후 필요한 공정만 담아 안내드리며, 추가 비용이 생기는 부분은 미리 말씀드립니다.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>정기 관리는 얼마나 자주 받아야 하나요?</summary>
+          <div class="a"><p>이용 인원과 주변 환경, 계절에 따라 다릅니다. 상담 시 시설에 맞는 관리 주기를 제안드리고, 필요한 경우 정기 관리 일정으로 진행할 수 있습니다.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>지방도 방문 가능한가요?</summary>
+          <div class="a"><p>전국 시·도 방문이 가능합니다. 지역과 일정에 따라 방문 가능한 날짜가 달라지므로, 상담 시 희망 날짜를 알려주시면 조율해 드립니다.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>어린이집·아파트 단지도 가능한가요?</summary>
+          <div class="a"><p>가능합니다. 어린이집·유치원·학교의 모래놀이터는 물론, 아파트 단지 내 놀이터와 공용부까지 시설 규모에 맞춰 진행합니다.</p></div>
+        </details>
+        <details class="qa reveal">
+          <summary>실내 방역과 해충 방제도 함께 되나요?</summary>
+          <div class="a"><p>됩니다. 모래놀이터 소독과 함께 교실·급식실·화장실 등 실내 방역과 해충 방제를 같이 진행할 수 있습니다. 한 번 방문으로 함께 관리받으실 수 있습니다.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <span class="eyebrow" style="justify-content:center">Contact</span>
+      <h2>무료 상담 · 현장 진단 · 맞춤 견적</h2>
+      <p class="lead">시설 규모와 모래 상태를 확인한 뒤, 필요한 공정만 담아 견적을 드립니다. 전화 한 통이면 상담부터 일정 조율까지 한 번에 진행됩니다.</p>
+      <a class="contact-phone" href="tel:010-3638-2224">010-3638-2224</a>
+      <div class="contact-btns">
+        <a class="btn btn-primary" href="tel:010-3638-2224">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          전화 상담하기
+        </a>
+        <a class="btn btn-ghost" href="sms:010-3638-2224">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-4-.9L3 21l1.9-4.6A8.3 8.3 0 0 1 3.8 12 8.4 8.4 0 0 1 12 3.6h.5a8.4 8.4 0 0 1 8.5 7.9z"/></svg>
+          문자로 상담하기
+        </a>
+      </div>
+      <div class="contact-meta">
+        <span><i></i>전국 시·도 방문 가능</span>
+        <span><i></i>무료 상담 · 현장 진단</span>
+        <span><i></i>친환경 약제 사용</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="assets/logo-mark.png" alt="">
+          <b>GUYS</b>
+        </div>
+        <p class="foot-info" style="margin-top:12px">
+          모래소독 방역 · 방역소독 전문<br>
+          모래놀이터 소독 | 실내·외 방역 | 해충 방제
+        </p>
+      </div>
+      <div class="foot-info">
+        <strong>상담</strong> 010-3638-2224 (전화 · 문자)<br>
+        <strong>지역</strong> 전국 시·도 서비스 가능<br>
+        <strong>시설</strong> 어린이집 · 유치원 · 학교 · 공원 · 아파트 단지 · 상가 · 병원
+      </div>
+    </div>
+    <p class="copy">© <span id="year">2026</span> GUYS. 아이들이 안전하게 뛰어놀 수 있는 공간을 만듭니다.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="call" href="tel:010-3638-2224">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    전화 상담
+  </a>
+  <a class="sms" href="sms:010-3638-2224">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-4-.9L3 21l1.9-4.6A8.3 8.3 0 0 1 3.8 12 8.4 8.4 0 0 1 12 3.6h.5a8.4 8.4 0 0 1 8.5 7.9z"/></svg>
+    문자 상담
+  </a>
+</div>
+
+<script>
+  (function () {
+    var header = document.getElementById('siteHeader');
+    var onScroll = function () {
+      if (window.scrollY > 24) header.classList.add('solid');
+      else header.classList.remove('solid');
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // 한 번에 하나의 FAQ만 열기
+    var items = document.querySelectorAll('details.qa');
+    items.forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (d.open) {
+          items.forEach(function (o) { if (o !== d) o.open = false; });
+        }
+      });
+    });
+
+    // 스크롤 등장 효과
+    var reveals = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      reveals.forEach(function (el, i) {
+        el.style.transitionDelay = (Math.min(i % 4, 3) * 60) + 'ms';
+        io.observe(el);
+      });
+    } else {
+      reveals.forEach(function (el) { el.classList.add('in'); });
+    }
+  })();
+</script>
+</body>
+</html>

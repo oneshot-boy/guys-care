@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oneshot-boy.github.io/guys-care/sitemap.xml
